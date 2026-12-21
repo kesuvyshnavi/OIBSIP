@@ -6,11 +6,11 @@ A landing page for a fictional coffee subscription brand called Roastline.
 
 ## Status
 
-Work in progress. So far only the HTML structure is done: navigation links, hero text, three content sections, and a footer. Styling comes next.
+Work in progress. The HTML structure is done and a stylesheet is linked with basic fonts, spacing, and heading sizes. Layout and colours come next.
 
 ## Tech Stack
 
-HTML5
+HTML5, CSS3
 
 ## How to Run
 
