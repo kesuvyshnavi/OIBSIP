@@ -24,3 +24,58 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin: 0 auto;
   padding: 0 20px;
 }
+
+
+.nav {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe5e1;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f4d3a;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4a5550;
+}
+
+.hero {
+  background: #1f4d3a;
+  color: #ffffff;
+  padding: 72px 0;
+}
+
+.subhead {
+  font-size: 20px;
+  max-width: 540px;
+  margin-bottom: 32px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f2a900;
+  color: #1b1f1d;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+}

@@ -4,9 +4,14 @@
 
 A landing page for a fictional coffee subscription brand called Roastline.
 
+## Features so far
+
+- Sticky navigation bar with 4 links
+- Hero section with headline, subheadline, and a call-to-action button
+
 ## Status
 
-Work in progress. The HTML structure is done and a stylesheet is linked with basic fonts, spacing, and heading sizes. Layout and colours come next.
+Work in progress. Content sections and footer still need styling.
 
 ## Tech Stack
 
