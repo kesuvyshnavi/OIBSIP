@@ -8,10 +8,12 @@ A landing page for a fictional coffee subscription brand called Roastline.
 
 - Sticky navigation bar with 4 links
 - Hero section with headline, subheadline, and a call-to-action button
+- Why Roastline section laid out with CSS Grid
+- How it works section with numbered steps (CSS counters)
 
 ## Status
 
-Work in progress. Content sections and footer still need styling.
+Work in progress. Reviews and footer still need styling, and the page is not responsive yet.
 
 ## Tech Stack
 
