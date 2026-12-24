@@ -124,3 +124,42 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-weight: bold;
   border-radius: 50%;
 }
+
+/* Reviews and footer */
+blockquote {
+  margin: 0;
+  padding: 24px;
+  background: #eef2ef;
+  border-radius: 6px;
+}
+
+blockquote footer {
+  font-weight: bold;
+  color: #1f4d3a;
+}
+
+.footer {
+  background: #14332a;
+  color: #d8e6df;
+  padding: 48px 0 24px;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.footer p { margin: 0 0 6px; }
+.footer-brand { font-size: 24px; font-weight: bold; color: #ffffff; }
+.footer-title { font-weight: bold; color: #ffffff; }
+.footer a { color: #d8e6df; text-decoration: none; }
+.social li { margin-bottom: 6px; }
+
+.copyright {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px !important;
+  padding-top: 20px;
+  border-top: 1px solid #2c5446;
+}
