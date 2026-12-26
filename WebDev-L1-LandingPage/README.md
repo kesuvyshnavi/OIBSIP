@@ -2,20 +2,22 @@
 
 **Oasis Infobyte Internship | Web Development & Designing | Level 1, Task 1**
 
-A landing page for a fictional coffee subscription brand called Roastline.
+A responsive landing page for a fictional coffee subscription brand called Roastline.
 
-## Features so far
+## Features
 
-- Sticky navigation bar with 4 links
+- Sticky navigation bar with 4 links and smooth scrolling to each section
 - Hero section with headline, subheadline, and a call-to-action button
 - Why Roastline section laid out with CSS Grid
 - How it works section with numbered steps (CSS counters)
 - Reviews section with three testimonial cards
 - Footer with placeholder contact details and social links
+- Responsive layout using media queries, so nothing breaks on mobile
+- Hover effects on links and the button
 
 ## Status
 
-Work in progress. The page is not responsive yet (mobile layout and smooth scrolling are next).
+Functionally complete. Final polish (CSS variables, custom fonts, hero graphic) comes next.
 
 ## Tech Stack
 

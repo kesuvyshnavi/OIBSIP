@@ -1,4 +1,4 @@
-/* Basic page styles */
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -25,7 +25,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding: 0 20px;
 }
 
-/* Navigation bar (sticky) and hero section */
+
 .nav {
   position: sticky;
   top: 0;
@@ -80,7 +80,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: 6px;
 }
 
-/* Features and steps sections */
+
 .section { padding: 72px 0; }
 .alt { background: #eef2ef; }
 
@@ -162,4 +162,30 @@ blockquote footer {
   margin-top: 40px !important;
   padding-top: 20px;
   border-top: 1px solid #2c5446;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; 
+}
+
+* { box-sizing: border-box; }
+
+.nav-links a:hover { color: #1f4d3a; }
+.btn:hover { background: #ffc22e; }
+.footer a:hover { color: #f2a900; }
+
+@media (max-width: 800px) {
+  h1 { font-size: 34px; }
+  h2 { font-size: 26px; }
+  .hero { padding: 48px 0; }
+  .section { padding: 48px 0; }
+  .grid,
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .nav-inner { flex-direction: column; gap: 10px; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 6px 16px; }
 }
