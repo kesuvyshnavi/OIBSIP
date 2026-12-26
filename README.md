@@ -1,27 +1,31 @@
-# OIBSIP
+# OIBSIP: Oasis Infobyte Internship Projects
 
-**Oasis Infobyte Internship Program | Web Development & Designing**
-Intern: Vyshnavi Kesu
+**Intern:** Vyshnavi Kesu | **Track:** Web Development & Designing | **Level:** 1
 
-This repository contains all my internship task submissions.
+This repository holds all my task submissions for the Oasis Infobyte Student Internship Program (SIP). Each task lives in its own folder with source code, a README, and screenshots.
 
-## Level 1
+## Level 1 Tasks
 
-| Task | Project | Folder |
-|---|---|---|
-| 1 | Landing Page | [WebDev-L1-LandingPage](./WebDev-L1-LandingPage) |
-| 2 | Personal Portfolio | Coming soon |
-| 3 | Temperature Converter | Coming soon |
+| # | Task | Folder | Tech | Status |
+|---|---|---|---|---|
+| 1 | Landing Page (Roastline) | [WebDev-L1-LandingPage](WebDev-L1-LandingPage) | HTML5, CSS3 | Completed |
+| 2 | Personal Portfolio | [WebDev-L1-Portfolio](WebDev-L1-Portfolio) | HTML5, CSS3 | In progress|
+| 3 | Temperature Converter | WebDev-L1-TemperatureConverter | HTML5, CSS3, JavaScript |coming soon  |
 
-## Level 2
+## Task Summaries
 
-| Task | Project | Folder |
-|---|---|---|
-| 1 | Calculator | Coming soon |
-| 2 | Tribute Page | Coming soon |
-| 3 | To-Do Web App | Coming soon |
-| 4 | Login Authentication System | Coming soon |
+**Task 1: Landing Page.** A responsive landing page for a fictional coffee subscription brand, with a sticky navbar, hero section, three content sections, and a footer.
+
+**Task 2: Personal Portfolio.** A responsive portfolio site with hero, about, skills grid, project cards, and contact sections, plus smooth scrolling.
+
+## How to View a Project
+
+1. Clone the repo: `git clone https://github.com/kesuvyshnavi/OIBSIP.git`
+2. Open a task folder.
+3. Double-click its `index.html`.
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/vyshnavi-kesu-361073378) | [GitHub](https://github.com/kesuvyshnavi)
+
+#oasisinfobyte
