@@ -27,12 +27,22 @@ HTML5, CSS3, Google Fonts
 
 ## Screenshots
 
-Add your screenshots to a `screenshots` folder and link them here:
+### Desktop View
 
-```
-![Desktop view](screenshots/desktop.png)
-![Mobile view](screenshots/mobile.png)
-```
+**Hero**
+![Desktop hero section](screenshots/desktop-1-hero.png)
+
+**Features and How It Works**
+![Desktop features and steps](screenshots/desktop-2-features-and-steps.png)
+
+**Reviews and Footer**
+![Desktop reviews and footer](screenshots/desktop-3-reviews-and-footer.png)
+
+### Mobile View
+
+| Hero | Features and Steps | Steps and Reviews | Reviews and Footer |
+|---|---|---|---|
+| <img src="screenshots/mobile-1-hero.png" alt="Mobile hero section" width="200"> | <img src="screenshots/mobile-2-features-and-steps.png" alt="Mobile features and steps" width="200"> | <img src="screenshots/mobile-3-steps-and-reviews.png" alt="Mobile steps and reviews" width="200"> | <img src="screenshots/mobile-4-reviews-and-footer.png" alt="Mobile reviews and footer" width="200"> |
 
 ## What I Learned
 
