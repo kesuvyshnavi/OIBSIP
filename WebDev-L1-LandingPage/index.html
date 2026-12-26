@@ -4,14 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Roastline | Fresh coffee at your door every two weeks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Sticky navigation bar -->
   <header class="nav">
     <div class="container nav-inner">
       <a class="brand" href="#top">Roastline</a>
-      <nav>
+      <nav aria-label="Main navigation">
         <ul class="nav-links">
           <li><a href="#features">Why Roastline</a></li>
           <li><a href="#how">How it works</a></li>
@@ -24,6 +28,7 @@
 
   <main id="top">
 
+    <!-- Hero section -->
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
@@ -31,9 +36,21 @@
           <p class="subhead">Pick a roast, set a schedule, and get a fresh bag from small farms every two weeks. Skip or cancel any time.</p>
           <a class="btn" href="#how">Start my first box</a>
         </div>
+
+        <!-- Coffee bag drawn with CSS only -->
+        <div class="bag" aria-hidden="true">
+          <div class="bag-top"></div>
+          <div class="bag-body">
+            <p class="bag-brand">Roastline</p>
+            <p class="bag-name">Guji, Ethiopia</p>
+            <p class="bag-notes">Light roast. Peach, jasmine, honey.</p>
+            <p class="bag-date">Roasted Tuesday</p>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- Content section 1: Features -->
     <section class="section" id="features">
       <div class="container">
         <h2>Better coffee, less effort</h2>
@@ -54,6 +71,7 @@
       </div>
     </section>
 
+    <!-- Content section 2: How it works (a real sequence, so numbered) -->
     <section class="section alt" id="how">
       <div class="container">
         <h2>How it works</h2>
@@ -74,6 +92,7 @@
       </div>
     </section>
 
+    <!-- Content section 3: Testimonials -->
     <section class="section" id="reviews">
       <div class="container">
         <h2>What our drinkers say</h2>
@@ -96,6 +115,7 @@
 
   </main>
 
+  <!-- Footer with placeholder contact and social links -->
   <footer class="footer" id="contact">
     <div class="container footer-inner">
       <div>

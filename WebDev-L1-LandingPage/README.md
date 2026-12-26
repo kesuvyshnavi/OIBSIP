@@ -2,33 +2,45 @@
 
 **Oasis Infobyte Internship | Web Development & Designing | Level 1, Task 1**
 
-A responsive landing page for a fictional coffee subscription brand called Roastline.
+A responsive static landing page for a fictional coffee subscription brand, built with plain HTML5 and CSS3 (no JavaScript).
 
 ## Features
 
 - Sticky navigation bar with 4 links and smooth scrolling to each section
-- Hero section with headline, subheadline, and a call-to-action button
-- Why Roastline section laid out with CSS Grid
-- How it works section with numbered steps (CSS counters)
-- Reviews section with three testimonial cards
+- Hero section with headline, subheadline, call-to-action button, and a coffee bag drawn in pure CSS
+- Three content sections: Why Roastline (features), How it works (steps), and Reviews (testimonials)
 - Footer with placeholder contact details and social links
-- Responsive layout using media queries, so nothing breaks on mobile
-- Hover effects on links and the button
-
-## Status
-
-Functionally complete. Final polish (CSS variables, custom fonts, hero graphic) comes next.
+- Consistent colour palette defined once as CSS variables
+- Responsive layout built with CSS Grid and Flexbox, checked down to mobile widths
+- `box-sizing: border-box` and deliberate spacing so no elements overlap
+- Clear typography: Bricolage Grotesque for headings, Public Sans for body text
 
 ## Tech Stack
 
-HTML5, CSS3
+HTML5, CSS3, Google Fonts
 
 ## How to Run
 
 1. Download or clone this repository.
 2. Open the `WebDev-L1-LandingPage` folder.
-3. Double-click `index.html` to open it in your browser.
+3. Double-click `index.html` to open it in your browser (an internet connection is needed to load the fonts).
+
+## Screenshots
+
+Add your screenshots to a `screenshots` folder and link them here:
+
+```
+![Desktop view](screenshots/desktop.png)
+![Mobile view](screenshots/mobile.png)
+```
+
+## What I Learned
+
+- Structuring a page with semantic HTML (`header`, `nav`, `main`, `section`, `footer`)
+- Building responsive layouts with CSS Grid (`auto-fit` and `minmax`) and Flexbox
+- Organising colours and fonts with CSS custom properties
+- Making a sticky navbar work with anchor links using `scroll-padding-top`
 
 ## Author
 
-Vyshnavi Kesu | [GitHub](https://github.com/kesuvyshnavi)
+Vyshnavi Kesu | [LinkedIn](https://www.linkedin.com/in/vyshnavi-kesu-361073378) | [GitHub](https://github.com/kesuvyshnavi)
