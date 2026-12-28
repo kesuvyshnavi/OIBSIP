@@ -1,6 +1,6 @@
 # OIBSIP: Oasis Infobyte Internship Projects
 
-**Intern:** Vyshnavi Kesu | **Track:** Web Development & Designing | **Level:** 1
+**Intern:** Kesu Vyshnavi | **Track:** Web Development & Designing | **Level:** 1
 
 This repository holds all my task submissions for the Oasis Infobyte Student Internship Program (SIP). Each task lives in its own folder with source code, a README, and screenshots.
 
@@ -9,8 +9,8 @@ This repository holds all my task submissions for the Oasis Infobyte Student Int
 | # | Task | Folder | Tech | Status |
 |---|---|---|---|---|
 | 1 | Landing Page (Roastline) | [WebDev-L1-LandingPage](WebDev-L1-LandingPage) | HTML5, CSS3 | Completed |
-| 2 | Personal Portfolio | [WebDev-L1-Portfolio](WebDev-L1-Portfolio) | HTML5, CSS3 | In progress|
-| 3 | Temperature Converter | WebDev-L1-TemperatureConverter | HTML5, CSS3, JavaScript |coming soon  |
+| 2 | Personal Portfolio | [WebDev-L1-Portfolio](WebDev-L1-Portfolio) | HTML5, CSS3 | Completed |
+| 3 | Temperature Converter | WebDev-L1-TemperatureConverter | HTML5, CSS3, JavaScript | In progress |
 
 ## Task Summaries
 
