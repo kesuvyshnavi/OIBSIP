@@ -3,61 +3,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Kesu Vyshnavi| Web Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Kesu Vyshnavi | Web Developer Portfolio</title>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="nav">
     <div class="container nav-inner">
-      <a class="brand" href="#top">Vyshnavi Kesu</a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+      <a class="brand" href="#top">Vyshnavi<span>.</span></a>
+      <nav aria-label="Main"><ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul></nav>
     </div>
   </header>
 
   <main id="top">
-
     <section class="hero">
       <div class="container hero-inner">
-        <div class="avatar">VK</div>
-        <div class="hero-text">
-          <h1>Hi, I'm Vyshnavi Kesu</h1>
-          <p class="role">Web Development &amp; Designing Intern</p>
-          <p>I build clean, responsive websites with HTML, CSS and JavaScript.</p>
+        <div>
+          <p class="badge">Open to frontend internships</p>
+          <h1>Hi, I'm <em>Kesu Vyshnavi</em></h1>
+          <p class="lead">Computer Science student who builds responsive, user-friendly web applications.</p>
           <a class="btn" href="#projects">View my projects</a>
-          <a class="btn btn-outline" href="#contact">Contact me</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+        <div class="code" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+<pre><b>const</b> developer = {
+  name: <s>"Vyshnavi"</s>,
+  role: <s>"Web Developer"</s>,
+  stack: [<s>"React"</s>, <s>"Node"</s>, <s>"SQL"</s>],
+  learning: <b>true</b>
+};</pre>
         </div>
       </div>
     </section>
 
     <section class="section" id="about">
-      <div class="container">
-        <h2>About Me</h2>
-        <p>I'm a B.Tech Computer Science student at JNTU Anantapur who enjoys turning ideas into clean, working websites. I'm currently interning at Oasis Infobyte, where I'm building web projects with HTML, CSS and JavaScript. I learn something new with every project and I'm aiming to grow into a full-stack developer.</p>
+      <div class="container about">
+        <div>
+          <h2>About me</h2>
+          <p>I'm a B.Tech Computer Science student (2024–2028) at JNTU Anantapur. I enjoy turning ideas into clean, working websites, and I'm currently a Web Development and Designing intern at Oasis Infobyte.</p>
+          <ul class="stats">
+            <li><strong>8.80</strong>CGPA</li>
+            <li><strong>3</strong>Full-stack projects</li>
+            <li><strong>2</strong>Internships</li>
+          </ul>
+        </div>
+        <ol class="timeline">
+          <li><time>Dec 2026 – present</time><strong>Oasis Infobyte</strong>Web Development and Designing intern</li>
+          <li><time>Jul – Sep 2026</time><strong>Infosys Springboard 7.0</strong>Virtual internship, team project Veridex</li>
+          <li><time>2024 – 2028</time><strong>JNTU Anantapur</strong>B.Tech, Computer Science and Engineering</li>
+        </ol>
       </div>
     </section>
 
     <section class="section alt" id="skills">
       <div class="container">
         <h2>Skills</h2>
-        <ul class="skills">
-          <li>HTML5</li>
-          <li>CSS3</li>
-          <li>JavaScript (learning)</li>
-          <li>Responsive Design</li>
-          <li>Git &amp; GitHub</li>
-          <li>VS Code</li>
-        </ul>
+        <p class="intro">What I work with, and where I've used it.</p>
+        <div class="skills">
+          <article class="skill wide dark">
+            <span class="icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Frontend</h3>
+            <p>Responsive interfaces, from semantic markup to React components and hooks.</p>
+            <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li><li>Flexbox</li><li>CSS Grid</li></ul>
+            <p class="used">Used in: FacultyPulse, Roastline, this portfolio</p>
+          </article>
+          <article class="skill ">
+            <span class="icon" aria-hidden="true">{ }</span>
+            <h3>Backend</h3>
+            <p>Server routes, APIs and authentication.</p>
+            <ul class="chips"><li>Node.js</li><li>Express</li><li>JWT</li><li>bcrypt</li></ul>
+            <p class="used">Used in: Veridex, FacultyPulse</p>
+          </article>
+          <article class="skill ">
+            <span class="icon" aria-hidden="true">DB</span>
+            <h3>Databases</h3>
+            <p>Designing and querying relational data.</p>
+            <ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>SQL</li><li>Supabase</li></ul>
+            <p class="used">Used in: Veridex, DHAS, FacultyPulse</p>
+          </article>
+          <article class="skill ">
+            <span class="icon" aria-hidden="true">AI</span>
+            <h3>AI Integration</h3>
+            <p>Adding AI-powered analysis to web apps.</p>
+            <ul class="chips"><li>Groq API</li><li>LangGraph.js</li><li>Prompting</li></ul>
+            <p class="used">Used in: Veridex</p>
+          </article>
+          <article class="skill ">
+            <span class="icon" aria-hidden="true">Py</span>
+            <h3>Languages</h3>
+            <p>Programming fundamentals and problem solving.</p>
+            <ul class="chips"><li>Python</li><li>Java</li><li>C</li></ul>
+            <p class="used">Used in: coursework and certifications</p>
+          </article>
+          <article class="skill full">
+            <span class="icon" aria-hidden="true">⚙</span>
+            <h3>Tools &amp; Workflow</h3>
+            <p>What I use to build, version and ship.</p>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Render</li></ul>
+            <p class="used">Used in: Veridex, this internship</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -66,36 +117,55 @@
         <h2>Projects</h2>
         <div class="projects">
           <article class="project">
-            <h3>Roastline Landing Page</h3>
-            <p>A responsive landing page for a fictional coffee brand, built with HTML5 and CSS3 using Flexbox and CSS Grid.</p>
-            <a href="https://github.com/kesuvyshnavi/OIBSIP/tree/main/WebDev-L1-LandingPage">View on GitHub</a>
+            <div class="cover c1"><span>Veridex</span></div>
+            <div class="body">
+              <p class="kind">Team of six</p>
+              <p>AI platform that analyses startup markets, competitors and risks, with PDF reports. I built the Project Input module.</p>
+              <ul class="chips"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Groq</li></ul>
+              <a class="more" href="https://github.com/kesuvyshnavi/veridex">View code →</a>
+            </div>
           </article>
           <article class="project">
-            <h3>Temperature Converter</h3>
-            <p>A web tool that converts between Celsius, Fahrenheit and Kelvin with input validation. Coming soon.</p>
-            <a href="#">GitHub link coming soon</a>
+            <div class="cover c2"><span>DHAS</span></div>
+            <div class="body">
+              <p class="kind">Team of three</p>
+              <p>Digital health assistant with reports and reminders. I added symptom tracking and improved mobile layout and database stability.</p>
+              <ul class="chips"><li>MySQL</li><li>Responsive UI</li></ul>
+              
+            </div>
+          </article>
+          <article class="project">
+            <div class="cover c3"><span>FacultyPulse</span></div>
+            <div class="body">
+              <p class="kind">Mini project</p>
+              <p>Faculty feedback system with separate Student, Faculty and Admin portals.</p>
+              <ul class="chips"><li>React</li><li>Express</li><li>MySQL</li></ul>
+              
+            </div>
+          </article>
+          <article class="project">
+            <div class="cover c4"><span>Roastline</span></div>
+            <div class="body">
+              <p class="kind">Oasis Infobyte · Task 1</p>
+              <p>Responsive landing page for a fictional coffee subscription brand.</p>
+              <ul class="chips"><li>HTML5</li><li>CSS3</li></ul>
+              <a class="more" href="https://github.com/kesuvyshnavi/OIBSIP/tree/main/WebDev-L1-LandingPage">View code →</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="contact">
+    <section class="section contact" id="contact">
       <div class="container">
-        <h2>Contact</h2>
-        <p>Have a question or an opportunity? Get in touch.</p>
-        <ul class="contact-links">
-          <li><a href="mailto:kesuvyshnavi22@gmail.com"></a>kesuvyshnavi22@gmail.com</li>
-          <li><a href="https://www.linkedin.com/in/vyshnavi-kesu-361073378">LinkedIn</a></li>
-          <li><a href="https://github.com/kesuvyshnavi">GitHub</a></li>
-        </ul>
+        <h2>Let's work together</h2>
+        <p>Have a question or an opportunity? I'd love to hear from you.</p>
+        <a class="btn" href="mailto:kesuvyshnavi22@gmail.com">kesuvyshnavi22@gmail.com</a>
+        <p class="links"><a href="https://www.linkedin.com/in/vyshnavi-kesu-361073378">LinkedIn</a><a href="https://github.com/kesuvyshnavi">GitHub</a></p>
       </div>
     </section>
-
   </main>
 
-  <footer class="footer">
-    <p>&copy; 2026 Kesu Vyshnavi. Built during the Oasis Infobyte internship.</p>
-  </footer>
-
+  <footer class="footer">&copy; 2026 Kesu Vyshnavi. Built during the Oasis Infobyte internship.</footer>
 </body>
 </html>
