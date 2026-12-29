@@ -49,11 +49,11 @@ pre s { color: var(--mint); text-decoration: none; }
 .timeline time { display: block; font-size: .85rem; }
 .timeline strong { display: block; color: var(--ink); }
 
-
+/* Skills: bento grid */
 .intro { color: var(--muted); margin-bottom: 32px; }
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .skill { display: flex; flex-direction: column; padding: 26px; background: var(--white); border: 1px solid var(--line); border-radius: 18px; transition: transform .2s, box-shadow .2s; }
-.skill:hover, .project:hover { transform: translateY(-5px); box-shadow: 0 16px 32px #14212b1f; }
+.skill:hover { transform: translateY(-5px); box-shadow: 0 16px 32px #14212b1f; }
 .skill p { color: var(--muted); }
 .wide { grid-column: span 2; }
 .full { grid-column: 1 / -1; }
@@ -66,17 +66,20 @@ pre s { color: var(--mint); text-decoration: none; }
 .dark .chips li { background: #ffffff1a; border-color: #ffffff33; color: var(--white); }
 .skill .used { margin: auto 0 0; font-size: .85rem; border-top: 1px solid #8884; padding-top: 12px; }
 
-.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 16px; }
-.project { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
-.cover { height: 140px; display: grid; place-items: center; color: var(--white); font: 800 1.8rem Sora, sans-serif; }
-.c1 { background: linear-gradient(135deg, #14212b, #0e7c86); }
-.c2 { background: linear-gradient(135deg, #0e7c86, #2a9d6f); }
-.c3 { background: linear-gradient(135deg, #3d3a8c, #7b5ea7); }
-.c4 { background: linear-gradient(135deg, #14332a, #8a5a00); }
-.body { padding: 22px; }
-.body p { color: var(--muted); }
-.kind { font-size: .85rem; font-weight: 600; margin-bottom: 6px; }
-.more { font-weight: 600; text-decoration: none; }
+/* Projects: panels that stack while scrolling */
+.projects { counter-reset: project; margin-top: 32px; display: grid; gap: 40px; }
+.project { counter-increment: project; position: sticky; top: 90px; min-height: 280px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: center; padding: 44px 48px; overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: linear-gradient(120deg, var(--white) 45%, #dff1f0); box-shadow: 0 -8px 30px #14212b14; }
+.project:nth-child(2) { top: 108px; }
+.project:nth-child(3) { top: 126px; }
+.project:nth-child(4) { top: 144px; }
+.project::after { content: "0" counter(project); position: absolute; right: 16px; bottom: -34px; font: 800 9rem/1 Sora, sans-serif; color: #0e7c861c; pointer-events: none; }
+.project h3 { margin: 0; font-size: 2rem; }
+.project h3::after { content: ""; display: block; width: 48px; height: 5px; margin-top: 14px; border-radius: 3px; background: var(--orange); }
+.body { position: relative; z-index: 1; }
+.body p { color: var(--muted); font-size: 1.15rem; }
+.project .chips li { background: var(--white); border-color: #0e7c8640; color: var(--teal); }
+.more { display: inline-block; padding: 9px 20px; border-radius: 30px; background: var(--ink); color: var(--white); font-weight: 600; text-decoration: none; transition: background .2s; }
+.more:hover { background: var(--teal); }
 
 .contact { text-align: center; background: var(--mist); }
 .contact .btn { overflow-wrap: anywhere; }
@@ -85,8 +88,9 @@ pre s { color: var(--mint); text-decoration: none; }
 
 @media (max-width: 800px) {
   .hero, .section { padding: 56px 0; }
-  .hero-inner, .about, .projects, .skills { grid-template-columns: minmax(0, 1fr); }
+  .hero-inner, .about, .skills { grid-template-columns: minmax(0, 1fr); }
   .wide { grid-column: auto; }
+  .project { position: static; min-height: 0; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 32px 26px 48px; }
 }
 @media (max-width: 480px) {
   .nav-inner { justify-content: center; }
@@ -94,5 +98,8 @@ pre s { color: var(--mint); text-decoration: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .skill, .project { transition: none; }
+  .btn, .skill, .more { transition: none; }
 }
+
+/* short screens: no stacking, so nothing gets hidden */
+@media (max-height: 560px) { .project { position: static; } }
