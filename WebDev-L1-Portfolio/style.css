@@ -49,7 +49,6 @@ pre s { color: var(--mint); text-decoration: none; }
 .timeline time { display: block; font-size: .85rem; }
 .timeline strong { display: block; color: var(--ink); }
 
-/* Skills: bento grid */
 .intro { color: var(--muted); margin-bottom: 32px; }
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .skill { display: flex; flex-direction: column; padding: 26px; background: var(--white); border: 1px solid var(--line); border-radius: 18px; transition: transform .2s, box-shadow .2s; }
@@ -66,7 +65,6 @@ pre s { color: var(--mint); text-decoration: none; }
 .dark .chips li { background: #ffffff1a; border-color: #ffffff33; color: var(--white); }
 .skill .used { margin: auto 0 0; font-size: .85rem; border-top: 1px solid #8884; padding-top: 12px; }
 
-/* Projects: panels that stack while scrolling */
 .projects { counter-reset: project; margin-top: 32px; display: grid; gap: 40px; }
 .project { counter-increment: project; position: sticky; top: 90px; min-height: 280px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: center; padding: 44px 48px; overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: linear-gradient(120deg, var(--white) 45%, #dff1f0); box-shadow: 0 -8px 30px #14212b14; }
 .project:nth-child(2) { top: 108px; }
@@ -90,7 +88,7 @@ pre s { color: var(--mint); text-decoration: none; }
   .hero, .section { padding: 56px 0; }
   .hero-inner, .about, .skills { grid-template-columns: minmax(0, 1fr); }
   .wide { grid-column: auto; }
-  .project { position: static; min-height: 0; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 32px 26px 48px; }
+  .project, .project:nth-child(n) { position: relative; top: 0; min-height: 0; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 32px 26px 48px; }
 }
 @media (max-width: 480px) {
   .nav-inner { justify-content: center; }
@@ -101,5 +99,5 @@ pre s { color: var(--mint); text-decoration: none; }
   .btn, .skill, .more { transition: none; }
 }
 
-/* short screens: no stacking, so nothing gets hidden */
-@media (max-height: 560px) { .project { position: static; } }
+
+@media (max-height: 560px) { .project, .project:nth-child(n) { position: relative; top: 0; } }
