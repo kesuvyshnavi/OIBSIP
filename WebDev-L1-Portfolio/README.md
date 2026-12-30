@@ -22,20 +22,20 @@ Clone the repository, open `WebDev-L1-Portfolio`, and double-click `index.html`.
 ## Screenshots
 
 ### Desktop
-![Desktop hero](screenshots/desktop-1-hero.png)
+![Desktop hero](Screenshots/desktop-1-hero.png)
 
-![Desktop about](screenshots/desktop-2-about.png)
+![Desktop about](Screenshots/desktop-2-about.png)
 
-![Desktop skills](screenshots/desktop-3-skills.png)
+![Desktop skills](Screenshots/desktop-3-skills.png)
 
-![Desktop projects](screenshots/desktop-4-projects.png)
+![Desktop projects](Screenshots/desktop-4-projects.png)
 
-![Desktop projects-stack](screenshots/desktop-5-projects-stack.png)
+![Desktop projects-stack](Screenshots/desktop-5-projects-stack.png)
 
-![Desktop contact](screenshots/desktop-6-contact.png)
+![Desktop contact](Screenshots/desktop-6-contact.png)
 
 ### Mobile
-<img src="screenshots/mobile-1-hero.png" alt="Mobile hero" width="180"> <img src="screenshots/mobile-2-about.png" alt="Mobile about" width="180"> <img src="screenshots/mobile-3-skills.png" alt="Mobile skills" width="180"> <img src="screenshots/mobile-4-projects.png" alt="Mobile projects" width="180"> <img src="screenshots/mobile-5-contact.png" alt="Mobile contact" width="180">
+<img src="Screenshots/mobile-1-hero.png" alt="Mobile hero" width="180"> <img src="Screenshots/mobile-2-about.png" alt="Mobile about" width="180"> <img src="Screenshots/mobile-3-skills.png" alt="Mobile skills" width="180"> <img src="Screenshots/mobile-4-projects.png" alt="Mobile projects" width="180"> <img src="Screenshots/mobile-5-contact.png" alt="Mobile contact" width="180">
 
 ## Author
 Kesu Vyshnavi | [LinkedIn](https://www.linkedin.com/in/vyshnavi-kesu-361073378) | [GitHub](https://github.com/kesuvyshnavi)
